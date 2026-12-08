@@ -1,0 +1,248 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: #1f2937;
+  line-height: 1.6;
+  background-color: #ffffff;
+}
+
+.container {
+  width: 90%;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+/* Header & Navigasi */
+header {
+  background-color: #0f4c5c;
+  color: #ffffff;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.nav-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 0;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  color: #f3f4f6;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover {
+  color: #fb8b24;
+}
+
+.btn-nav {
+  background-color: #fb8b24;
+  color: #ffffff !important;
+  padding: 8px 16px;
+  border-radius: 6px;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(135deg, #0f4c5c 0%, #1b6b7a 100%);
+  color: #ffffff;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero h2 {
+  font-size: 2.2rem;
+  margin-bottom: 14px;
+}
+
+.hero p {
+  max-width: 680px;
+  margin: 0 auto 24px;
+  color: #e5e7eb;
+}
+
+/* Section & Grid */
+.section {
+  padding: 64px 0;
+}
+
+.bg-light {
+  background-color: #f8fafc;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 1.8rem;
+  color: #0f4c5c;
+  margin-bottom: 36px;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 24px;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 24px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+.card h3 {
+  color: #0f4c5c;
+  margin: 10px 0;
+  font-size: 1.2rem;
+}
+
+.badge {
+  display: inline-block;
+  background-color: #e0f2fe;
+  color: #0369a1;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.price-tag {
+  margin-top: 14px;
+  font-weight: 700;
+  color: #d97706;
+}
+
+.hotel-meta {
+  font-size: 0.92rem;
+  margin-bottom: 8px;
+}
+
+.hotel-note {
+  margin-top: 12px;
+  font-size: 0.86rem;
+  color: #4b5563;
+  background-color: #f3f4f6;
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+
+/* Form & Transaksi */
+.transaction-wrapper {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 28px;
+  align-items: start;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  font-size: 0.92rem;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+.btn-primary {
+  display: inline-block;
+  background-color: #fb8b24;
+  color: #ffffff;
+  border: none;
+  padding: 12px 22px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.2s;
+}
+
+.btn-primary:hover {
+  background-color: #e07614;
+}
+
+.btn-full {
+  width: 100%;
+}
+
+.receipt-card {
+  border-top: 4px solid #0f4c5c;
+}
+
+.receipt-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px dashed #e5e7eb;
+  font-size: 0.94rem;
+}
+
+.receipt-total {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 14px;
+  margin-top: 8px;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #0f4c5c;
+}
+
+.status-success {
+  margin-top: 16px;
+  background-color: #dcfce7;
+  color: #166534;
+  padding: 10px 14px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+footer {
+  background-color: #0f4c5c;
+  color: #e5e7eb;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 0.9rem;
+}
